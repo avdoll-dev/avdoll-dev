@@ -1,4 +1,4 @@
-# Hey, I'm avdoll-dev 👋
+# Hey, I'm avdoll-dev 
 
 ### Computer Science Student | Software Development | Cybersecurity | AI
 
